@@ -1,0 +1,150 @@
+/* General Reset */
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(to bottom right, #e8f0ff, #e9f7ef);
+}
+
+/* App Layout */
+.app-container {
+  min-height: 100vh;
+  padding: 30px;
+  text-align: center;
+}
+
+/* Header */
+.app-title {
+  font-size: 2.5rem;
+  color: #2b6cb0;
+  margin-bottom: 5px;
+}
+
+.app-subtitle {
+  color: #4a5568;
+  margin-bottom: 30px;
+}
+
+/* Grid Layout */
+.card-grid {
+  display: grid;
+  gap: 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+@media (min-width: 768px) {
+  .card-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Cards */
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  text-align: left;
+}
+
+/* Card Text */
+.card-title {
+  margin-bottom: 8px;
+  color: #2d3748;
+}
+
+.card-text {
+  color: #4a5568;
+  margin-bottom: 15px;
+}
+
+/* Inputs */
+.input,
+.textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e0;
+  margin-bottom: 15px;
+  font-size: 1rem;
+}
+
+.textarea {
+  min-height: 120px;
+  resize: none;
+}
+
+/* Buttons */
+.primary-btn {
+  background-color: #3182ce;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  width: 100%;
+  cursor: pointer;
+}
+
+.secondary-btn {
+  background-color: #38a169;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.outline-btn {
+  background: transparent;
+  border: 2px solid #3182ce;
+  color: #3182ce;
+  padding: 8px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Coping List */
+.coping-list {
+  padding-left: 0;
+  list-style: none;
+  margin-bottom: 15px;
+}
+
+.coping-list li {
+  margin-bottom: 8px;
+}
+
+/* Footer */
+.footer {
+  margin-top: 40px;
+  font-size: 0.85rem;
+  color: #4a5568;
+}
+/* Mood Emoji Grid */
+.mood-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.mood-btn {
+  border: 1px solid #cbd5e0;
+  background: #f7fafc;
+  border-radius: 10px;
+  padding: 10px;
+  cursor: pointer;
+  font-size: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.mood-btn span {
+  font-size: 0.8rem;
+}
+
+.mood-btn.active {
+  background-color: #bee3f8;
+  border-color: #3182ce;
+}
